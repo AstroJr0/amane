@@ -143,7 +143,7 @@ The child moves with its rectangle.
 Putting it together:
 
 ```rust
-use amane::{App, Center, Color, LayerWindow, Pointer, Rectangle, Shadow, Text};
+use amane::{App, Center, LayerWindow, Pointer, Rectangle, Shadow, Text};
 
 fn main() {
     App::new().window(view).run();
@@ -163,6 +163,6 @@ fn button(label: &str) -> Rectangle {
         .align_child(Center, Center)
         .cursor(Pointer)
         .on_click(|_| println!("saved"))
-        .child(Text::new(label).color(Color::from("#1e1e2e")))
+        .child(Text::new(label).color("#1e1e2e"))
 }
 ```

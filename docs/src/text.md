@@ -31,10 +31,10 @@ The defaults are size 16, black, regular weight, and your system's `sans-serif` 
 
 ```rust,ignore
 Text::new("hello").color(Color::WHITE)
-Text::new("hello").color(Color::from("#cdd6f4"))
+Text::new("hello").color("#cdd6f4")
 ```
 
-`color` takes a `Color`. Unlike `Rectangle::fill`, it doesn't take a hex string directly, so wrap hex strings in `Color::from`.
+`color` takes a `Color` or a hex string, the same as `Rectangle::fill`.
 
 ## Fonts
 

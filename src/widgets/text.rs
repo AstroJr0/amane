@@ -45,8 +45,10 @@ impl Text {
     }
 
     /// the color of the letters, black by default
-    pub fn color(mut self, color: Color) -> Self {
-        self.color = color;
+    ///
+    /// takes a `Color` or a hex string like `"#cdd6f4"`
+    pub fn color(mut self, color: impl Into<Color>) -> Self {
+        self.color = color.into();
 
         self
     }

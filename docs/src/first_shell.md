@@ -84,14 +84,13 @@ fn view() -> LayerWindow {
                 .width(Parent)
                 .height(Parent)
                 .fill("#1e1e2e")
-                .child(Text::new("my shell").size(16.0).color(Color::from("#cdd6f4"))),
+                .child(Text::new("my shell").size(16.0).color("#cdd6f4")),
         )
 }
 ```
 
 Save, and the bar restarts with the new look.
 
-`.fill` takes a hex string directly. `.color` on `Text` takes a `Color`, so a hex string goes through `Color::from`.
 
 ## 5. Run it for real
 

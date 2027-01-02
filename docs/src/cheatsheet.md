@@ -140,7 +140,7 @@ use amane::*;
 |---|---|
 | `Text::new("hello")` | takes `&str`, `String`, or `format!(...)` |
 | `.size(20.0)` | 16 by default |
-| `.color(Color::WHITE)` | takes a `Color`. Wrap hex in `Color::from("#...")`. |
+| `.color(Color::WHITE)` | takes a `Color` or a hex string like `"#cdd6f4"` |
 | `.font("JetBrains Mono")` | a font family |
 | `.weight(Weight::Bold)` | or a number like `300` |
 | `.elide()` | one line, cut off with "…" |
@@ -161,7 +161,7 @@ use amane::*;
 | `.focused()` | takes keys without a click |
 | `.on_change(\|text\| ...)` | after every change |
 | `.on_submit(\|text\| ...)` | on Enter |
-| `.size(18.0)`, `.color(c)`, `.width(w)` | look and size |
+| `.size(18.0)`, `.color(c)`, `.width(w)` | look and size; `color` takes a `Color` or a hex string |
 | `TextInput::set_text("id", "...")` | replaces its text |
 
 ## ScrollArea
